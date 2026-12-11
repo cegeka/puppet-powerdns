@@ -678,7 +678,7 @@ describe 'powerdns', type: :class do
 
           it {
             is_expected.to contain_file("#{recursor_dir}/forward_zones.conf") \
-              .with_content(%r{^example.com=1.1.1.1})
+              .with_content(%r{^example.com=8.8.8.8})
           }
         end
       end

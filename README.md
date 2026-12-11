@@ -60,7 +60,7 @@ powerdns::forward_zones:
   'example.com': 10.0.0.1
   'foo': 192.168.1.1
    # recurse queries
-  '+.': 1.1.1.1;8.8.8.8;8.8.4.4
+  '+.': 8.8.8.8;8.8.4.4
 ```
 
 ### Backends
